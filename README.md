@@ -4,7 +4,7 @@ DevOps and Cloud Engineer. I work with AWS, Linux, containers, Terraform and CI/
 repeatable deployment workflows, with a focus on clear infrastructure, least privilege and
 verifiable results.
 
-![Profile overview](assets/profile-overview.png)
+<p align="center"><img src="assets/profile-overview.png" alt="Profile overview" width="548"></p>
 
 ## Featured project: Z-Chain / V-Sec Platform
 
@@ -17,7 +17,7 @@ AI gateway), and the AWS infrastructure is defined in Terraform for region `eu-n
 - DevOps Graduation Report (PDF, 155 pages): [download](https://github.com/V-Sec-Platform/z-chain-documentation/raw/refs/heads/docs/zchain-centralization-20261128/11_DEVOPS_REVIEW_2026-12-26/DevOps_Graduation_Report_PreMigration.pdf)
 - Platform repositories are in the [V-Sec-Platform](https://github.com/V-Sec-Platform) organisation, plus [frontend-deploy](https://github.com/emanryandev/frontend-deploy).
 
-![Z-Chain system context](assets/zchain-system-context.png)
+<p align="center"><img src="assets/zchain-system-context.png" alt="Z-Chain system context" width="701"></p>
 
 ## DevOps practice repositories
 
